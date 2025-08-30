@@ -1,0 +1,8 @@
+# React Native
+MiUTNFrontend/node_modules/
+MiUTNFrontend/android/.gradle/
+MiUTNFrontend/android/app/build/
+MiUTNFrontend/android/build/
+MiUTNFrontend/ios/build/
+MiUTNFrontend/*.log
+MiUTNFrontend/.env
